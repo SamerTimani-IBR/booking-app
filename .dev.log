@@ -1,0 +1,33 @@
+  ▲ Next.js 14.2.5
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.4s
+ ○ Compiling / ...
+ ✓ Compiled / in 2s (492 modules)
+ GET / 200 in 2167ms
+ ✓ Compiled in 238ms (251 modules)
+ GET / 200 in 45ms
+ ✓ Compiled /_not-found in 167ms (481 modules)
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 300ms
+ ✓ Compiled /book in 167ms (484 modules)
+ ✓ Compiled /admin/login in 304ms (524 modules)
+ ✓ Compiled /admin/dashboard in 138ms (526 modules)
+ POST /admin/login 303 in 242ms
+ ✓ Compiled /admin/bookings/[id] in 175ms (529 modules)
+ POST /admin/bookings/BK1001 200 in 59ms
+ ✓ Compiled /admin/bookings in 191ms (531 modules)
+ POST /admin/dashboard 303 in 44ms
+ ✓ Compiled /book/details in 183ms (530 modules)
+ ✓ Compiled /confirmation/[ref] in 196ms (532 modules)
+ POST /book/details?service=facial&date=2026-05-03&time=09:30 303 in 516ms
+ POST /admin/login 303 in 34ms
+ POST /admin/login?error=1 303 in 29ms
+ POST /admin/bookings/BK1006 200 in 32ms
+ ✓ Compiled /admin/slots in 283ms (535 modules)
+ POST /admin/bookings/BK1006 200 in 55ms
+ POST /admin/bookings/BK1006 200 in 40ms
+ POST /admin/bookings/BK1005 200 in 27ms
+ POST /admin/bookings/BK1001 200 in 47ms
+ POST /admin/bookings/BK1001 303 in 70ms
+ POST /admin/login 303 in 54ms
